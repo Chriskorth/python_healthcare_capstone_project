@@ -1,1 +1,1 @@
-# python_healthcare_capstone_project
+Analyzing patient, doctor, hospital, and visit data for MediCare Health Network to uncover revenue trends, satisfaction insights, and operational efficiencies across 200 hospitals and 10,000+ patient visits using Python, Pandas, and Seaborn."
